@@ -1,0 +1,32 @@
+{
+  "name": "smart_property_finder",
+  "version": "1.0.0",
+  "description": "smart property finder",
+  "main": "index.js",
+   "private": true,
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "vite",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sonkybyu/smart_property_finder.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/sonkybyu/smart_property_finder/issues"
+  },
+  "homepage": "https://github.com/sonkybyu/smart_property_finder#readme",
+  "devDependencies": {
+    "vite": "^8.4.0"
+  },
+  "dependencies": {
+    "leaflet": "^1.9.4"
+  }
+}

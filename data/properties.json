@@ -18,7 +18,9 @@
         ],
         "agent": "Smart Property Finder",
         "phone": "+234 800 123 4567",
-        "featured": true
+        "featured": true,
+        "latitude": 5.164009,
+        "longitude":7.729509
     },
     {
         "id": 2,
@@ -40,7 +42,9 @@
         ],
         "agent": "Smart Property Finder",
         "phone": "+234 800 123 4567",
-        "featured": true
+        "featured": true,
+          "latitude": 5.1933834749466845,
+          "longitude": 7.580877735434801
     },
     {
         "id": 3,
@@ -61,7 +65,9 @@
         ],
         "agent": "Smart Property Finder",
         "phone": "+234 800 123 4567",
-        "featured": true
+        "featured": true,
+        "latitude": 5.220662290871868,
+        "longitude": 7.678310982237413
     },
     {
         "id": 4,
@@ -82,7 +88,9 @@
         ],
         "agent": "Smart Property Finder",
         "phone": "+234 800 123 4567",
-        "featured": false
+        "featured": false,
+        "latitude": 5.034768057273893, 
+        "longitude": 7.92816992513299
     },
     {
         "id": 5,
@@ -104,7 +112,9 @@
         ],
         "agent": "Smart Property Finder",
         "phone": "+234 800 123 4567",
-        "featured": true
+        "featured": true,
+        "latitude": 4.986859336344159,
+        "longitude": 7.960164917615785
     },
     {
         "id": 6,
@@ -124,8 +134,10 @@
         ],
         "agent": "Smart Property Finder",
         "phone": "+234 800 123 4567",
-        "featured": false
-    },
+        "featured": false,
+         "latitude": 5.0299934328838,
+        "longitude": 7.938052590193381
+   },
     {
         "id": 7,
         "title": "Premium Vacation Home",
@@ -146,8 +158,10 @@
         ],
         "agent": "Smart Property Finder",
         "phone": "+234 800 123 4567",
-        "featured": true
-    },
+        "featured": true,
+         "latitude": 5.013846962475207,
+        "longitude": 7.94734233879508
+   },
     {
         "id": 8,
         "title": "Large 4-Bedroom Family Home",
@@ -168,6 +182,8 @@
         ],
         "agent": "Smart Property Finder",
         "phone": "+234 800 123 4567",
-        "featured": false
-    }
+        "featured": false,
+        "latitude": 5.003506782936398,
+        "longitude": 7.953167365614795
+   }
 ]
